@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Navigate, useNavigate } from 'react-router-dom'
+import ThemeToggle from '../components/ThemeToggle'
 import { useAuth } from '../context/AuthContext'
 import { validatePhone } from '../utils/phoneValidation'
 
@@ -39,28 +40,30 @@ function LoginPage() {
   }
 
   return (
-    <main className="min-h-screen flex items-center justify-center px-4 py-12">
-      <section className="w-full max-w-md bg-white border border-gray-200 rounded-2xl shadow-sm p-8">
+    <main className="relative min-h-screen flex items-center justify-center px-4 py-10 sm:py-12">
+      <div className="absolute top-4 right-4 sm:top-6 sm:right-6">
+        <ThemeToggle />
+      </div>
+
+      <section className="w-full max-w-md bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl shadow-sm p-6 sm:p-8 transition-colors">
         <div className="flex items-center justify-center gap-2.5">
           <div
             className="w-9 h-9 rounded-lg bg-indigo-600 flex items-center justify-center text-white"
             aria-hidden="true"
           >
-            <svg
-              className="w-5 h-5"
-              viewBox="0 0 24 24"
-              fill="currentColor"
-            >
+            <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
               <path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5Z" />
             </svg>
           </div>
-          <span className="text-lg font-semibold text-gray-900">UserHub</span>
+          <span className="text-lg font-semibold text-gray-900 dark:text-gray-100">
+            UserHub
+          </span>
         </div>
 
-        <h1 className="mt-5 text-2xl font-bold text-gray-900 text-center">
+        <h1 className="mt-5 text-xl sm:text-2xl font-bold text-gray-900 dark:text-gray-100 text-center">
           Welcome back
         </h1>
-        <p className="mt-1.5 text-sm text-gray-500 text-center">
+        <p className="mt-1.5 text-sm text-gray-500 dark:text-gray-400 text-center">
           Enter your phone number to sign in to your account.
         </p>
 
@@ -68,7 +71,7 @@ function LoginPage() {
           <div>
             <label
               htmlFor="phone"
-              className="block text-sm font-medium text-gray-700 mb-1.5"
+              className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5"
             >
               Phone number
             </label>
@@ -82,17 +85,17 @@ function LoginPage() {
               autoComplete="tel"
               aria-invalid={Boolean(error)}
               aria-describedby={error ? 'phone-error' : undefined}
-              className={`w-full rounded-lg border px-3.5 py-2.5 text-sm text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 ${
+              className={`w-full rounded-lg border bg-white dark:bg-gray-800 px-3.5 py-2.5 text-sm text-gray-900 dark:text-gray-100 placeholder:text-gray-400 dark:placeholder:text-gray-500 focus-visible:outline-none focus-visible:ring-2 transition-colors ${
                 error
-                  ? 'border-red-500 focus:ring-red-500 focus:border-red-500'
-                  : 'border-gray-300 focus:ring-indigo-500 focus:border-indigo-500'
+                  ? 'border-red-500 focus-visible:ring-red-500 focus-visible:border-red-500'
+                  : 'border-gray-300 dark:border-gray-700 focus-visible:ring-indigo-500 focus-visible:border-indigo-500'
               }`}
             />
             {error && (
               <p
                 id="phone-error"
                 role="alert"
-                className="mt-2 flex items-center gap-1.5 text-xs text-red-600"
+                className="mt-2 flex items-center gap-1.5 text-xs text-red-600 dark:text-red-400"
               >
                 <svg
                   className="w-4 h-4 shrink-0"
@@ -113,7 +116,7 @@ function LoginPage() {
 
           <button
             type="submit"
-            className="w-full rounded-lg bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 transition-colors cursor-pointer"
+            className="w-full rounded-lg bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-900 transition-colors cursor-pointer"
           >
             Login
           </button>

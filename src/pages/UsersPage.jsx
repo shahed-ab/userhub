@@ -33,21 +33,21 @@ function UsersPage() {
     <div className="min-h-screen">
       <Header />
 
-      <main className="max-w-5xl mx-auto px-4 sm:px-6 py-8">
+      <main className="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
         <div>
-          <h1 className="text-2xl sm:text-3xl font-bold text-gray-900">
+          <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-gray-100">
             Users
           </h1>
-          <p className="mt-1 text-sm text-gray-500">
+          <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
             Browse and search active members across your organization.
           </p>
         </div>
 
-        <div className="mt-6">
+        <div className="mt-5 sm:mt-6">
           <SearchBar value={searchQuery} onChange={setSearchQuery} />
         </div>
 
-        <div className="mt-6">
+        <div className="mt-5 sm:mt-6">
           {loading && <LoadingState label="Loading users..." />}
 
           {!loading && error && (
@@ -60,7 +60,7 @@ function UsersPage() {
           {!loading && !error && filteredUsers.length === 0 && <EmptyState />}
 
           {!loading && !error && filteredUsers.length > 0 && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-4">
               {filteredUsers.map((user) => (
                 <UserCard key={user.id} user={user} />
               ))}

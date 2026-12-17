@@ -7,24 +7,26 @@ function UserCard({ user }) {
   return (
     <Link
       to={`/users/${user.id}`}
-      className="block bg-white border border-gray-200 rounded-xl p-5 shadow-xs hover:border-indigo-300 hover:shadow-sm transition-all focus:outline-none focus:ring-2 focus:ring-indigo-500"
+      className="block bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl p-4 sm:p-5 shadow-xs hover:border-indigo-300 dark:hover:border-indigo-500/60 hover:shadow-sm transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
     >
-      <div className="flex items-center gap-4">
+      <div className="flex items-center gap-3.5 sm:gap-4">
         <div
-          className="w-11 h-11 rounded-full bg-indigo-50 text-indigo-600 flex items-center justify-center text-sm font-semibold shrink-0"
+          className="w-11 h-11 rounded-full bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-300 flex items-center justify-center text-sm font-semibold shrink-0"
           aria-hidden="true"
         >
           {initials}
         </div>
 
         <div className="min-w-0 flex-1">
-          <h2 className="text-sm font-semibold text-gray-900 truncate">
+          <h2 className="text-sm font-semibold text-gray-900 dark:text-gray-100 truncate">
             {user.name}
           </h2>
-          <p className="mt-0.5 text-xs text-gray-500 truncate">{user.email}</p>
-          <div className="mt-1.5 flex items-center gap-1.5 text-xs text-gray-500">
+          <p className="mt-0.5 text-xs text-gray-500 dark:text-gray-400 truncate">
+            {user.email}
+          </p>
+          <div className="mt-1.5 flex items-center gap-1.5 text-xs text-gray-500 dark:text-gray-400">
             <svg
-              className="w-3.5 h-3.5 text-gray-400 shrink-0"
+              className="w-3.5 h-3.5 text-gray-400 dark:text-gray-500 shrink-0"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
