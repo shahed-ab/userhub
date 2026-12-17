@@ -48,7 +48,7 @@ function LoginPage() {
       <section className="w-full max-w-md bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl shadow-sm p-6 sm:p-8 transition-colors">
         <div className="flex items-center justify-center gap-2.5">
           <div
-            className="w-9 h-9 rounded-lg bg-indigo-600 flex items-center justify-center text-white"
+            className="w-9 h-9 rounded-lg bg-brand-600 flex items-center justify-center text-white"
             aria-hidden="true"
           >
             <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
@@ -88,7 +88,7 @@ function LoginPage() {
               className={`w-full rounded-lg border bg-white dark:bg-gray-800 px-3.5 py-2.5 text-sm text-gray-900 dark:text-gray-100 placeholder:text-gray-400 dark:placeholder:text-gray-500 focus-visible:outline-none focus-visible:ring-2 transition-colors ${
                 error
                   ? 'border-red-500 focus-visible:ring-red-500 focus-visible:border-red-500'
-                  : 'border-gray-300 dark:border-gray-700 focus-visible:ring-indigo-500 focus-visible:border-indigo-500'
+                  : 'border-gray-300 dark:border-gray-700 focus-visible:ring-brand-500 focus-visible:border-brand-500'
               }`}
             />
             {error && (
@@ -116,7 +116,7 @@ function LoginPage() {
 
           <button
             type="submit"
-            className="w-full rounded-lg bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-900 transition-colors cursor-pointer"
+            className="w-full rounded-lg bg-brand-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-900 transition-colors cursor-pointer"
           >
             Login
           </button>

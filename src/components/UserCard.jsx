@@ -7,11 +7,11 @@ function UserCard({ user }) {
   return (
     <Link
       to={`/users/${user.id}`}
-      className="block bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl p-4 sm:p-5 shadow-xs hover:border-indigo-300 dark:hover:border-indigo-500/60 hover:shadow-sm transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+      className="block bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl p-4 sm:p-5 shadow-xs hover:border-brand-300 dark:hover:border-brand-500/60 hover:shadow-sm transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"
     >
       <div className="flex items-center gap-3.5 sm:gap-4">
         <div
-          className="w-11 h-11 rounded-full bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-300 flex items-center justify-center text-sm font-semibold shrink-0"
+          className="w-11 h-11 rounded-full bg-brand-50 dark:bg-brand-950 text-brand-600 dark:text-brand-300 flex items-center justify-center text-sm font-semibold shrink-0"
           aria-hidden="true"
         >
           {initials}

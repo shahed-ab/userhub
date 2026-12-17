@@ -10,7 +10,7 @@ function DetailCard({ title, icon, children }) {
   return (
     <section className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl p-5 sm:p-6 shadow-xs transition-colors">
       <h2 className="flex items-center gap-2 text-sm font-semibold text-gray-900 dark:text-gray-100 pb-3 border-b border-gray-100 dark:border-gray-800">
-        <span className="text-indigo-600 dark:text-indigo-400" aria-hidden="true">
+        <span className="text-brand-600 dark:text-brand-400" aria-hidden="true">
           {icon}
         </span>
         <span>{title}</span>
@@ -58,7 +58,7 @@ function UserDetailPage() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
         <Link
           to="/"
-          className="inline-flex items-center gap-1.5 text-sm font-medium text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-md"
+          className="inline-flex items-center gap-1.5 text-sm font-medium text-brand-600 dark:text-brand-400 hover:text-brand-700 dark:hover:text-brand-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded-md"
         >
           <svg
             className="w-4 h-4"
@@ -100,7 +100,7 @@ function UserDetailPage() {
               <section className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl p-5 sm:p-7 shadow-xs transition-colors">
                 <div className="flex items-center gap-4 sm:gap-5">
                   <div
-                    className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-300 flex items-center justify-center text-lg sm:text-xl font-bold shrink-0"
+                    className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-brand-50 dark:bg-brand-950 text-brand-600 dark:text-brand-300 flex items-center justify-center text-lg sm:text-xl font-bold shrink-0"
                     aria-hidden="true"
                   >
                     {getInitials(user.name)}
@@ -147,7 +147,7 @@ function UserDetailPage() {
                           href={websiteHref}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-indigo-600 dark:text-indigo-400 hover:underline break-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-xs"
+                          className="text-brand-600 dark:text-brand-400 hover:underline break-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded-xs"
                         >
                           {user.website}
                         </a>
