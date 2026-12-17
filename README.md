@@ -11,6 +11,10 @@ Use this phone number on the `/login` page to sign in:
 ```text
 +254712345678
 ```
+<img width="1843" height="918" alt="image" src="https://github.com/user-attachments/assets/ef1b222f-567c-44f6-94cc-0a25c3cb3357" />
+<img width="1825" height="848" alt="image" src="https://github.com/user-attachments/assets/f307f8a1-7218-40d0-bafd-a08ec4f31879" />
+<img width="1774" height="816" alt="image" src="https://github.com/user-attachments/assets/1358db08-036d-49ff-b779-e9d390f63237" />
+
 
 ---
 
